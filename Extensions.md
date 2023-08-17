@@ -37,3 +37,13 @@ A file called `Example.yaml` is in the Extensions directory of this project. The
 `labels` - Changes the QLabel text when a node is clicked.
 
 `edits` - Change if the QLineEdits will be enabled or not when the node is clicked. 
+
+# Loading
+Open up FLW3 editor, and a menu called `Extensions` will be at the top of the application. It will be disabled until a `msbf` file is loaded.
+
+Once a file is loaded, clicking the extensions will load it.
+
+![image](https://github.com/AbdyyEee/FLW3-Editor/assets/82438230/2b21297c-6e31-4a7a-b4de-8add825b425f)
+
+If a flowchart or node is selected, all of the nodes in the current list will be updated.
+
